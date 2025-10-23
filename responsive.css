@@ -1,0 +1,257 @@
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  font-family: Arial, sans-serif;
+  /*margin: 0;*/
+  line-height: 1.6;
+  background-color: #f9f9f9;
+  color: #333;
+}
+
+/* Layout / Containers */
+.container {
+  max-width: 1100px;
+  margin: 0 auto;
+  padding: 2rem;
+}
+
+/* Header / Hero */
+.header {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  justify-content: center;
+  background: #0b3d91;
+  color: #fff;
+  padding: 3rem 1rem;
+  text-align: center;
+}
+.header h1 {
+  margin-bottom: 0.5rem;
+  font-size: 2rem;
+}
+.header p {
+  font-size: 1.2rem;
+  max-width: 600px;
+}
+.cta-link {
+  display: inline-block;
+  margin-top: 1.5rem;
+  color: #fff;
+  text-decoration: underline;
+  font-weight: 500;
+}
+
+/* Navigation */
+.nav {
+  background: #062b63;
+  /*padding: 1rem;
+  position: sticky;
+  top: 0;
+  z-index: 1000;*/
+}
+.nav ul {
+  list-style: none;
+  /*margin: 0;*/
+  padding: 1rem;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 1.5rem;
+}
+.nav li {
+  margin: 0.5rem 1rem;
+}
+.nav a {
+  color: #fff;
+  text-decoration: none;
+  /*font-weight: bold;*/
+  font-weight: 500;
+  transition: color 0.3s;
+}
+.nav a:hover {
+  /*text-decoration: underline;*/
+  color: #00b4d8
+}
+
+/* Sections */
+section {
+  max-width: 1000px;
+  margin: 2rem auto;
+  padding: 0 2rem;
+}
+section h2 {
+  border-bottom: 2px solid #0b3d91;
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+/* Skills Grid */
+/*.skills-grid {
+  display: grid;
+  grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+  gap: 1rem;
+}*/
+/*.skills ul {*/
+#skills ul {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  gap: 1rem;
+  padding-top: 1rem;
+}
+/*.skills li {*/
+#skills li {
+  background: #e8eef5;
+  border-radius: 8px;
+  padding: 0.75rem 1.25rem;
+  font-weight: 500;
+  color: #0b1e33;
+  box-shadow: 0 1px 4px rgba(0,0,0,0.1);
+}
+
+/* Projects */
+#projects {
+  display: flex;
+  flex-direction: column;
+  gap: 1rem;
+  padding: 0 2rem;
+}
+.project-card {
+  background: #fff;
+  padding: 1.5rem;
+  border-radius: 8px;
+  box-shadow: 0 2px 5px rgba(0,0,0,0.1);
+  /*margin-bottom: 1rem;*/
+  flex: 1;
+}
+.project-card h3 {
+  /*margin-top: 0;*/
+  margin-bottom: 0.5rem;
+}
+
+/* Case study */
+.case-study {
+  display: flex;
+  flex-direction: column;
+  gap: 1.5rem;
+  background: #fff;
+  border-radius: 10px;
+  padding: 2rem;
+  box-shadow: 0 2px 8px rgba(0,0,0,0.05);
+}
+.case-study img {
+  max-width: 100%;
+  height: auto;
+  border-radius: 6px;
+}
+.case-study figcaption {
+  text-align: center;
+  font-size: 0.9rem;
+  color: #666;
+  margin-top: 0.5rem;
+}
+.case-study h3 {
+  color: #142b47;
+  margin-bottom: 0.5rem;
+}
+.case-study h4 {
+  color: #1a4b7a;
+  margin-top: 1rem;
+}
+.case-study p {
+  margin-bottom: 0.5rem;
+}
+
+/* Contact */
+#contact {
+  display: flex;
+  flex-direction: column;
+  align-items: center;
+  gap: 0.5rem;
+  padding: 2rem;
+  text-align: center;
+}
+#contact a {
+  color: #0b3d91;
+  text-decoration: none;
+}
+#contact a:hover {
+  text-decoration: underline;
+}
+
+/* Footer */
+footer {
+  background: #062b63;
+  color: #fff;
+  text-align: center;
+  padding: 1.5rem;
+  margin-top: 3rem;
+}
+
+/* responsive layouts */
+/*@media (max-width: 600px) {
+  .navbar ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .skills ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .header h1 {
+    font-size: 1.5rem;
+  }
+  .container {
+    padding: 1.5rem;
+  }
+}*/
+
+/* repsonsive breakpoints */
+/* Tablet screens */
+@media (max-width: 900px) {
+  .header h1 {
+    font-size: 2rem;
+  }
+  .nav ul {
+    flex-wrap: wrap;
+  }
+  #projects {
+    padding: 1rem;
+  }
+  .container {
+    padding: 1.5rem;
+  }
+}
+
+/* Mobile screens */
+@media (max-width: 600px) {
+  .header {
+    padding: 2rem 1rem;
+  }
+  .header h1 {
+    font-size: 1.7rem;
+  }
+  .nav ul {
+    flex-direction: column;
+    gap: 0.75rem;
+  }
+  #skills ul {
+    flex-direction: column;
+    align-items: center;
+  }
+  .project-card {
+    padding: 1rem;
+  }
+  section {
+    padding: 0 1rem;
+  }
+  footer {
+    font-size: 0.9rem;
+  }
+}
